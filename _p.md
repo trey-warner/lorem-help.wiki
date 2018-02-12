@@ -1,7 +1,7 @@
 ## The _p Option
 ### What it does
 **_p[count]**: Inserts a certain number of random Lorem Ipsum paragraphs into the current document. The count option indicates how many paragraphs to insert. For example, lorem_p3 will insert three paragraphs into the document. If the count option is not provided, one paragraph will be inserted. If the type of Lorem Ipsum text is not specified, the extension will generate paragraphs by default.  
-![_p_location](_p_location.png)  
+![_p_location](https://github.com/trey-warner/lorem-help/blob/master/_p_location.png?raw=true)  
 ### Examples
 **lorem_p3_short**: _(I'm using short to make the paragraphs shorter)_  
 
